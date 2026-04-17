@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+AM-202401,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+AM-202402,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+AM-202405,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+AM-202406,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+AM-202407,Other,Urgent,This complaint was categorized based on the specific words: 'child'.,NEEDS_REVIEW
+AM-202410,Pothole,Standard,This complaint was categorized based on the specific words: 'pothole'.,
+AM-202414,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+AM-202417,Other,Standard,"This complaint was categorized based on the specific words: 'heritage, waste'.",NEEDS_REVIEW
+AM-202421,Noise,Standard,This complaint was categorized based on the specific words: 'music'.,
+AM-202424,Road Damage,Standard,This complaint was categorized based on the specific words: 'road'.,
+AM-202429,Heat Hazard,Standard,This complaint was categorized based on the specific words: 'temperature'.,
+AM-202431,Other,Standard,"This complaint was categorized based on the specific words: 'heritage, road'.",NEEDS_REVIEW
+AM-202435,Other,Standard,"This complaint was categorized based on the specific words: 'heat, road'.",NEEDS_REVIEW
+AM-202444,Waste,Standard,This complaint was categorized based on the specific words: 'waste'.,
+AM-202445,Heat Hazard,Standard,This complaint was categorized based on the specific words: 'sun'.,

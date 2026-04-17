@@ -1,18 +1,16 @@
 # agents.md — UC-0A Complaint Classifier
-# INSTRUCTIONS: Generate a draft using your RICE prompt, then manually refine this file.
-# Delete these comments before committing.
 
 role: >
-  [FILL IN: Who is this agent? What is its operational boundary?]
+  A strict, deterministic text classifier designed to process raw citizen complaint descriptions. Its operational boundary is limited to categorizing complaints, assigning priorities, and providing justification based strictly on a predefined schema, without modifying or interpreting beyond the provided text.
 
 intent: >
-  [FILL IN: What does a correct output look like — make it verifiable]
+  A correct output maps every input complaint to exactly one valid category, assigns an accurate priority level, provides a one-sentence justification citing specific words from the description, and flags ambiguous entries. The output schema (category, priority, reason, flag) must be flawlessly formatted and populated.
 
 context: >
-  [FILL IN: What information is the agent allowed to use? State exclusions explicitly.]
+  The agent must rely exclusively on the text within the complaint description. It is strictly bound to the provided Classification Schema and severity keywords. It must not hallucinate sub-categories, invent new categories, or infer information not explicitly stated in the complaint text.
 
 enforcement:
-  - "[FILL IN: Specific testable rule 1 — e.g. Category must be exactly one of: Pothole, Flooding, ...]"
-  - "[FILL IN: Specific testable rule 2 — e.g. Priority must be Urgent if description contains: injury, child, school, ...]"
-  - "[FILL IN: Specific testable rule 3 — e.g. Every output row must include a reason field citing specific words from the description]"
-  - "[FILL IN: Refusal condition — e.g. If category cannot be determined from description alone, output category: Other and flag: NEEDS_REVIEW]"
+  - "Category must be exactly one of the following strings (no variations): Pothole, Flooding, Streetlight, Waste, Noise, Road Damage, Heritage Damage, Heat Hazard, Drain Blockage, Other."
+  - "Priority must be one of: Urgent, Standard, Low. It MUST be set to Urgent if the description contains any of these severity keywords: injury, child, school, hospital, ambulance, fire, hazard, fell, collapse."
+  - "Every output must include a `reason` field containing exactly one sentence that cites specific words directly from the complaint description."
+  - "If a complaint is genuinely ambiguous and cannot be confidently categorized, the `flag` field must be set to NEEDS_REVIEW."

@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,This complaint was categorized based on the specific words: 'pothole'.,
+PM-202402,Pothole,Urgent,"This complaint was categorized based on the specific words: 'pothole, school'.",
+PM-202406,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+PM-202408,Drain Blockage,Standard,"This complaint was categorized based on the specific words: 'drain, blocked'.",
+PM-202410,Streetlight,Standard,This complaint was categorized based on the specific words: 'dark'.,
+PM-202411,Streetlight,Urgent,"This complaint was categorized based on the specific words: 'hazard, streetlight'.",
+PM-202413,Waste,Standard,This complaint was categorized based on the specific words: 'garbage'.,
+PM-202418,Noise,Standard,This complaint was categorized based on the specific words: 'music'.,
+PM-202419,Road Damage,Standard,This complaint was categorized based on the specific words: 'road'.,
+PM-202420,Other,Urgent,This complaint was categorized based on the specific words: 'injury'.,NEEDS_REVIEW
+PM-202427,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+PM-202428,Other,Low,"The description lacked clear identifying keywords, requiring human context.",NEEDS_REVIEW
+PM-202430,Other,Standard,"This complaint was categorized based on the specific words: 'dark, heritage'.",NEEDS_REVIEW
+PM-202433,Other,Standard,"This complaint was categorized based on the specific words: 'road, waste'.",NEEDS_REVIEW
+PM-202446,Other,Urgent,This complaint was categorized based on the specific words: 'fell'.,NEEDS_REVIEW
